@@ -1,3 +1,29 @@
+### netbios
+
+[netbios]:https://raw.githubusercontent.com/huezo/samba_sh/master/samba.png
+
+![netbios][netbios]
+
+
+
+[netbios1]:https://huezohuezo1990.files.wordpress.com/2017/05/netbio.png
+
+![netbios1][netbios1]
+
+
+[netbios2]:https://huezohuezo1990.files.wordpress.com/2017/05/netbio1.png
+![netbios2][netbios2]
+
+
+
+
+
+
+
+
+
+
+
 
 
 
