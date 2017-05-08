@@ -17,9 +17,9 @@ sudo chmod +x samba.sh
 
 netbios
 
-[netbios]:https:https://huezohuezo1990.files.wordpress.com/2017/05/netbios2.png
 
-![netbios][netbios]
+[net]:https:https://huezohuezo1990.files.wordpress.com/2017/05/netbios2.png
+![net][net]
 
 
 
