@@ -1,6 +1,6 @@
 ### netbios
 
-[netbios]:https://raw.githubusercontent.com/huezo/samba_sh/master/samba.png
+[netbios]:https:https://huezohuezo1990.files.wordpress.com/2017/05/netbios2.png
 
 ![netbios][netbios]
 
