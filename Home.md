@@ -1,3 +1,20 @@
+## Permiso:
+
+```
+sudo chmod +x samba.sh
+```
+
+## Ejecutar:
+
+```
+./samba.sh
+```
+
+
+![samba](https://cloud.githubusercontent.com/assets/15940634/25787027/ed05ea92-335a-11e7-93ac-f5d645527750.png)
+
+
+
 ### netbios
 
 [netbios]:https:https://huezohuezo1990.files.wordpress.com/2017/05/netbios2.png
@@ -17,15 +34,6 @@
 
 
 
+## Descargar: 
 
-
-
-
-
-
-
-
-
-
-![Watch the video](https://raw.github.com/GabLeRoux/WebMole/master/ressources/WebMole_Youtube_Video.png)](https://www.youtube.com/embed/k6ekSAOBm-E)
-
+[https://github.com/huezo/samba_sh/releases](https://github.com/huezo/samba_sh/releases)
