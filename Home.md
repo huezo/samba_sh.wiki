@@ -47,6 +47,6 @@ con las Carpetas Compartidas
 ó
 
 ```
-wget -q https://raw.githubusercontent.com/huezo/samba_sh/master/samba.sh
+wget  https://raw.githubusercontent.com/huezo/samba_sh/master/samba.sh
 
 ```
