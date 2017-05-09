@@ -14,7 +14,7 @@ sudo chmod +x samba.sh
 
 ![samba][samba]
 
-
+[imagen completa](https://raw.githubusercontent.com/huezo/samba_sh/master/samba.png)
 
 netbios
 
@@ -26,6 +26,9 @@ netbios
 
 ![netbios][netbios]
 
+[imagen completa](https://raw.githubusercontent.com/huezo/samba_sh/master/samba.png)
+
+
 Nos permitira esto , en la pestaña de red sera visible el servidor samba
 con las Carpetas Compartidas
 
@@ -34,10 +37,16 @@ con las Carpetas Compartidas
 ![netbios1][netbios1]
 
 
+[imagen completa](https://raw.githubusercontent.com/huezo/samba_sh/master/netbio.png)
+
+
+
 [netbios2]:https://raw.githubusercontent.com/huezo/samba_sh/master/netbio1.png
 
 ![netbios2][netbios2]
 
+
+[imagen completa](https://raw.githubusercontent.com/huezo/samba_sh/master/netbio1.png)
 
 ## Descargar: 
 
