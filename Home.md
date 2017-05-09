@@ -10,28 +10,33 @@ sudo chmod +x samba.sh
 ./samba.sh
 ```
 
+[samba]:https://raw.githubusercontent.com/huezo/samba_sh/master/samba.png
 
-![samba](https://cloud.githubusercontent.com/assets/15940634/25787027/ed05ea92-335a-11e7-93ac-f5d645527750.png)
+![samba][samba]
 
 
 
 netbios
 
+## netbios 
+¿ Nombre de la Netbios ? 
 
-[netbios]:https://huezohuezo1990.files.wordpress.com/2017/05/netbios2.png
+
+[netbios]:https://raw.githubusercontent.com/huezo/samba_sh/master/netbios2.png
+
 ![netbios][netbios]
 
+Nos permitira esto , en la pestaña de red sera visible el servidor samba
+con las Carpetas Compartidas
 
-
-[netbios1]:https://huezohuezo1990.files.wordpress.com/2017/05/netbio.png
+[netbios1]:https://raw.githubusercontent.com/huezo/samba_sh/master/netbio.png
 
 ![netbios1][netbios1]
 
 
-[netbios2]:https://huezohuezo1990.files.wordpress.com/2017/05/netbio1.png
+[netbios2]:https://raw.githubusercontent.com/huezo/samba_sh/master/netbio1.png
+
 ![netbios2][netbios2]
-
-
 
 
 ## Descargar: 
